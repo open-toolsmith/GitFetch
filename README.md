@@ -9,3 +9,6 @@ GitHub 仓库搜索与下载桌面工具（Windows，Python + CustomTkinter）
 - 浏览仓库文件与 Releases
 - 直连优先，失败时自动切换镜像
 - 多线程、断点续传、SHA-256 校验
+
+v1.0.0下载连接
+https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.0
