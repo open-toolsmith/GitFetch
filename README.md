@@ -11,6 +11,8 @@ GitHub 仓库搜索与下载桌面工具（Windows，Python + CustomTkinter）
 - 多线程、断点续传、SHA-256 校验
 - 优化下载速度
 
+v1.1.5-Beta:敬请期待
+
 v1.0.1下载链接：https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.1
 
 v1.0.0下载连接： https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.0
