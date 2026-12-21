@@ -10,6 +10,7 @@ GitHub 仓库搜索与下载桌面工具（Windows，Python + CustomTkinter）
 - 直连优先，失败时自动切换镜像
 - 多线程、断点续传、SHA-256 校验
 - 优化下载速度
+- 多镜像下载
 
 v1.1.5-Beta:敬请期待
 
