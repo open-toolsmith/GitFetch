@@ -60,3 +60,10 @@ v1.1.5-Beta链接:https://github.com/open-toolsmith/GitFetch/releases/tag/v1.1.5
 v1.0.1下载链接：https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.1
 
 v1.0.0下载连接：https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.0
+
+## 说明
+
+- 本工具为免费开源工具，“爱发电”和“面包多”用于接收赞助、支持后续维护和版本更新。
+- 公共镜像由第三方提供，可用性可能变化；如遇下载失败请重试或更换镜像。
+- 软件不会将 GitHub Token 发送给第三方镜像。
+- 如果网络完全无法访问 GitHub API，搜索也会失败；本工具不能绕过网络封锁。
