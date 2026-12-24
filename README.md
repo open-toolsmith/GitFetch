@@ -53,10 +53,10 @@ v1.2.6购买链接：https://mbd.pub/o/bread/YZaZmJ1rZg==
 
 v1.2.5：       以做出但并未发布，预计在2026.12.25日发布
 
-v1.2.0:        以做出但并未发布，预计在2026.12.25日发布
+v1.2.0下载链接: https://github.com/open-toolsmith/GitFetch/releases/tag/v1.2.0
 
-v1.1.5-Beta:   https://github.com/open-toolsmith/GitFetch/releases/tag/v1.1.5-beta
+v1.1.5-Beta链接:https://github.com/open-toolsmith/GitFetch/releases/tag/v1.1.5-beta
 
 v1.0.1下载链接：https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.1
 
-v1.0.0下载连接： https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.0
+v1.0.0下载连接：https://github.com/open-toolsmith/GitFetch/releases/tag/v1.0.0
