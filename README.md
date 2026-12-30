@@ -49,9 +49,12 @@ GitHub 仓库搜索与下载桌面工具（Windows，Python + CustomTkinter）
 - 保留设置页自定义镜像、线程数等配置
 
 ## 版本下载
-v1.2.6购买链接：https://mbd.pub/o/bread/YZaZmJ1rZg==
+v1.2.6购买链接：
+爱发电：
+https://ifdian.net/a/GitFetch
+面包多：https://mbd.pub/o/bread/YZaZmJ1rZg==
 
-v1.2.5：       以做出但并未发布，预计在2026.12.31日发布
+v1.2.5：以做出但并未发布，预计在2026.12.31日发布
 
 v1.2.0下载链接: https://github.com/open-toolsmith/GitFetch/releases/tag/v1.2.0
 
